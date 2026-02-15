@@ -1,0 +1,34 @@
+<div class="user-info">
+  <div class="user-info__left">
+    <h1 class="user-info__name">{{ .Params.name }}</h1>
+    <p class="user-info__position">{{ .Params.position }}</p>
+  </div>
+  <div class="user-info__right">
+    <div class="user-info__row">
+      <i class="fas fa-phone-alt"></i>
+      <a href="tel:{{ .Params.phone }}" class="user-info__link">{{ .Params.phone }}</a>
+    </div>
+    <div class="user-info__row">
+      <i class="fas fa-envelope"></i>
+      <a href="mailto:{{ .Params.email }}" class="user-info__link">{{ .Params.email }}</a>
+    </div>
+    <div class="user-info__row">
+      <i class="fas fa-map-marker-alt"></i>
+      <span class="user-info__text">{{ .Params.location }}</span>
+    </div>
+    <div class="user-info__row">
+      <i class="fab fa-linkedin"></i>
+      <a href="{{ .Params.linkedin }}" target="_blank" class="user-info__link">{{ .Params.linkedin }}</a>
+    </div>
+    <div class="user-info__row">
+      <i class="fab fa-github"></i>
+      <a href="{{ .Params.github }}" target="_blank" class="user-info__link">{{ .Params.github }}</a>
+    </div>
+    {{ if .Params.gitlab }}
+    <div class="user-info__row">
+      <i class="fab fa-gitlab"></i>
+      <a href="{{ .Params.gitlab }}" target="_blank" class="user-info__link">{{ .Params.gitlab }}</a>
+    </div>
+    {{ end }}
+  </div>
+</div>

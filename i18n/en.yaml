@@ -1,0 +1,23 @@
+- id: resume_experience
+  translation: "Experience"
+
+- id: resume_education
+  translation: "Education"
+
+- id: resume_certifications
+  translation: "Certifications"
+
+- id: resume_skills
+  translation: "Technical Skills"
+
+- id: resume_projects
+  translation: "Projects"
+
+- id: resume_courses
+  translation: "Courses & Training"
+
+- id: resume_languages
+  translation: "Languages"
+
+- id: resume_page_title
+  translation: "Resume"

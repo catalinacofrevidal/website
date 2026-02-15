@@ -1,0 +1,27 @@
+{{- define "main" }}
+<header class="page-header">
+  {{ partial "breadcrumbs.html" . }}
+  <h1 class="post-title">
+    {{ .Title }}
+  </h1>
+  {{- if not (.Param "hideMeta") }}
+  <div class="post-meta">
+    {{- partial "translation_list.html" . -}}
+  </div>
+  {{- end }}
+  <hr class="page-header-divider">
+</header>
+
+{{ partial "user_info.html" . }}
+
+<div id="page-content">
+  {{ partial "experience.html" . }}
+  {{ partial "education.html" . }}
+  {{ partial "skills.html" . }}
+  {{ partial "certifications.html" . }}
+  {{ partial "projects.html" . }}
+  {{ partial "courses.html" . }}
+  {{ partial "languages.html" . }}
+</div>
+
+{{- end }}{{/* end main */}}

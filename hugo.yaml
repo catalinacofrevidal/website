@@ -1,0 +1,127 @@
+baseURL: "https://catalinacofrevidal.dev/"
+title: Catalina Cofré Vidal
+theme: ["PaperMod"]
+pagination.pagerSize: 5
+defaultContentLanguage: es
+languageCode: es-cl
+
+languages:
+  es:
+    languageName: "Español"
+    weight: 1
+    menu:
+      main:
+        - name: Acerca De
+          url: about
+          weight: 1
+        - name: CV
+          url: resume
+          weight: 3
+        # - name: cv (pdf)
+        #   url: resume.pdf
+        #   weight: 4
+        - name: Blog
+          url: blog
+          weight: 5
+        - name: Búsqueda
+          url: search
+          weight: 10
+    params:
+      defaultContentLanguage: es
+      profileMode:
+        enabled: true
+        title: Catalina Cofré Vidal
+        subtitle: Full-time Ingeniera DevOps & Site Reliability. Part-time gamer y fotógrafa.
+        imageUrl: "/images/profile.png"
+      socialIcons:
+        - name: linkedin
+          url: "https://www.linkedin.com/in/catalinacofrevidal/"
+        - name: email
+          url: "mailto:catalina.cofre.vidal@gmail.com"
+        - name: gitlab
+          url: "https://gitlab.com/catalinacofrevidal"
+        - name: github
+          url: "https://github.com/catalinacofrevidal"
+        - name: credly
+          url: "https://www.credly.com/users/catalinacofrevidal"
+        - name: certdirectory
+          url: "https://certdirectory.io/profile/catalinacofrevidal"
+
+  en:
+    languageName: "English"
+    weight: 2
+    menu:
+      main:
+        - name: About
+          url: about
+          weight: 1
+        - name: Resume
+          url: resume
+          weight: 3
+        # - name: resume (pdf)
+        #   url: resume.pdf
+        #   weight: 4
+        - name: Blog
+          url: blog
+          weight: 5
+        - name: Search
+          url: search
+          weight: 10
+    params:
+      defaultContentLanguage: en
+      profileMode:
+        enabled: true
+        title: Catalina Cofré Vidal
+        subtitle: Full-time DevOps & Site Reliability Engineer. Part-time gamer and photographer.
+        imageUrl: "/images/profile.png"
+      socialIcons:
+        - name: linkedin
+          url: "https://www.linkedin.com/in/catalinacofrevidal/"
+        - name: email
+          url: "mailto:catalina.cofre.vidal@gmail.com"
+        - name: gitlab
+          url: "https://gitlab.com/catalinacofrevidal"
+        - name: github
+          url: "https://github.com/catalinacofrevidal"
+        - name: credly
+          url: "https://www.credly.com/users/catalinacofrevidal"
+        - name: certdirectory
+          url: "https://certdirectory.io/profile/catalinacofrevidal"
+
+params:
+  env: production
+  title: catalina cofré vidal
+  keywords: [Blog, DevOps, Portfolio]
+  author: Catalina Cofré Vidal
+  DateFormat: "2006/01/02"
+
+  defaultTheme: auto # dark, light
+
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: false
+  disableSpecial1stPost: true
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: true
+  hideAuthor: true
+  showtoc: true
+  tocopen: false
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+markup:
+  highlight:
+    codeFences: true
+    noClasses: true
+    tabWidth: 4
+    style: catppuccin-macchiato
