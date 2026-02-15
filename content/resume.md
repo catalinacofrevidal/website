@@ -3,7 +3,6 @@ title: "Currículum Vitae"
 layout: "resume"
 name: "Catalina Cofré Vidal"
 position: "DevOps & Site Reliability Engineer"
-phone: ***REMOVED***
 email: "catalina.cofre.vidal@gmail.com"
 location: "Santiago, Chile"
 linkedin: "https://www.linkedin.com/in/catalinacofrevidal"
