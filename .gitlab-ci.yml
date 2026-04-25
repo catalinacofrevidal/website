@@ -7,7 +7,7 @@ variables:
 
 test: # builds and tests your site
   script:
-    - hugo -minify
+    - hugo --minify
   rules:
     - if: $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
 
